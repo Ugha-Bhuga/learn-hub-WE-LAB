@@ -1,0 +1,130 @@
+
+{
+  "skills": [
+    {
+      "id": 1,
+      "name": "Web Development",
+      "description": "Building responsive and modern websites using web technologies.",
+      "category": "Development",
+      "level": "Advanced",
+      "image_url": "https://placehold.co/600x400/111827/60A5FA?text=Web+Development",
+      "sub_items": [
+        {
+          "id": 101,
+          "name": "HTML5",
+          "level": "Advanced"
+        },
+        {
+          "id": 102,
+          "name": "CSS3",
+          "level": "Advanced"
+        },
+        {
+          "id": 103,
+          "name": "JavaScript",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "React Development",
+      "description": "Creating interactive user interfaces and dynamic web applications.",
+      "category": "Frontend",
+      "level": "Intermediate",
+      "image_url": "https://placehold.co/600x400/111827/60A5FA?text=React",
+      "sub_items": [
+        {
+          "id": 201,
+          "name": "React.js",
+          "level": "Intermediate"
+        },
+        {
+          "id": 202,
+          "name": "React Hooks",
+          "level": "Intermediate"
+        },
+        {
+          "id": 203,
+          "name": "Component Design",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "UI/UX Design",
+      "description": "Designing user-friendly interfaces and attractive digital experiences.",
+      "category": "Design",
+      "level": "Intermediate",
+      "image_url": "https://placehold.co/600x400/111827/A78BFA?text=UI+UX+Design",
+      "sub_items": [
+        {
+          "id": 301,
+          "name": "Figma",
+          "level": "Intermediate"
+        },
+        {
+          "id": 302,
+          "name": "Wireframing",
+          "level": "Intermediate"
+        },
+        {
+          "id": 303,
+          "name": "Prototyping",
+          "level": "Beginner"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Backend Development",
+      "description": "Developing server-side applications, APIs, and backend functionality.",
+      "category": "Development",
+      "level": "Intermediate",
+      "image_url": "https://placehold.co/600x400/111827/34D399?text=Backend",
+      "sub_items": [
+        {
+          "id": 401,
+          "name": "Node.js",
+          "level": "Intermediate"
+        },
+        {
+          "id": 402,
+          "name": "Express.js",
+          "level": "Intermediate"
+        },
+        {
+          "id": 403,
+          "name": "REST APIs",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Database Management",
+      "description": "Organizing, storing, and managing application data efficiently.",
+      "category": "Database",
+      "level": "Intermediate",
+      "image_url": "https://placehold.co/600x400/111827/FBBF24?text=Database",
+      "sub_items": [
+        {
+          "id": 501,
+          "name": "MongoDB",
+          "level": "Intermediate"
+        },
+        {
+          "id": 502,
+          "name": "MySQL",
+          "level": "Beginner"
+        },
+        {
+          "id": 503,
+          "name": "Database Design",
+          "level": "Intermediate"
+        }
+      ]
+    }
+  ]
+}

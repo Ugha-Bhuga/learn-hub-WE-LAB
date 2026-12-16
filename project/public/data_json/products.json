@@ -1,0 +1,162 @@
+
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Headphones",
+      "description": "Bluetooth headphones with noise cancellation",
+      "price": 49.99,
+      "category": "Electronics",
+      "stock": 100,
+      "image_url": "wireless-headphones.jpg",
+      "sub_items": [
+        {
+          "id": 101,
+          "name": "Black",
+          "price": 49.99,
+          "stock": 30
+        },
+        {
+          "id": 102,
+          "name": "White",
+          "price": 52.99,
+          "stock": 35
+        },
+        {
+          "id": 103,
+          "name": "Blue",
+          "price": 51.99,
+          "stock": 35
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Smart Watch",
+      "description": "Smartwatch with fitness tracking",
+      "price": 79.99,
+      "category": "Electronics",
+      "stock": 50,
+      "image_url": "smart-watch.jpg",
+      "sub_items": [
+        {
+          "id": 201,
+          "name": "Black 42mm",
+          "price": 79.99,
+          "stock": 20
+        },
+        {
+          "id": 202,
+          "name": "Silver 42mm",
+          "price": 84.99,
+          "stock": 15
+        },
+        {
+          "id": 203,
+          "name": "Gold 46mm",
+          "price": 89.99,
+          "stock": 15
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Cotton T-Shirt",
+      "description": "Comfortable casual cotton t-shirt",
+      "price": 15.99,
+      "category": "Clothing",
+      "stock": 120,
+      "image_url": "cotton-tshirt.jpg",
+      "sub_items": [
+        {
+          "id": 301,
+          "name": "Small - Black",
+          "price": 15.99,
+          "stock": 20
+        },
+        {
+          "id": 302,
+          "name": "Medium - Black",
+          "price": 15.99,
+          "stock": 25
+        },
+        {
+          "id": 303,
+          "name": "Large - White",
+          "price": 17.99,
+          "stock": 30
+        },
+        {
+          "id": 304,
+          "name": "XL - Blue",
+          "price": 17.99,
+          "stock": 20
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Running Shoes",
+      "description": "Lightweight sports running shoes",
+      "price": 69.99,
+      "category": "Footwear",
+      "stock": 55,
+      "image_url": "running-shoes.jpg",
+      "sub_items": [
+        {
+          "id": 401,
+          "name": "Size 7 - Black",
+          "price": 69.99,
+          "stock": 10
+        },
+        {
+          "id": 402,
+          "name": "Size 8 - White",
+          "price": 69.99,
+          "stock": 15
+        },
+        {
+          "id": 403,
+          "name": "Size 9 - Blue",
+          "price": 74.99,
+          "stock": 15
+        },
+        {
+          "id": 404,
+          "name": "Size 10 - Grey",
+          "price": 74.99,
+          "stock": 15
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Water Bottle",
+      "description": "Insulated stainless steel water bottle",
+      "price": 17.99,
+      "category": "Lifestyle",
+      "stock": 100,
+      "image_url": "water-bottle.jpg",
+      "sub_items": [
+        {
+          "id": 501,
+          "name": "500ml - Black",
+          "price": 17.99,
+          "stock": 30
+        },
+        {
+          "id": 502,
+          "name": "750ml - Silver",
+          "price": 21.99,
+          "stock": 35
+        },
+        {
+          "id": 503,
+          "name": "1 Liter - Blue",
+          "price": 24.99,
+          "stock": 35
+        }
+      ]
+    }
+  ]
+}
